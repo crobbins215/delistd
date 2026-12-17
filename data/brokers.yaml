@@ -1165,16 +1165,17 @@ brokers:
       category: marketing
     - id: cognism
       name: Cognism Inc.
-      email: legal@cognism.com
+      email: privacy@cognism.com
       website: https://www.cognism.com/
       opt_out_url: https://cognism.privacy.saymine.io/cognism
-      region: us
+      region: global
       category: marketing
+      notes: 'Rechecked 2026-12-17: the policy names privacy@cognism.com and the Privacy Centre for requests. Region global: the controller is Cognism Limited (UK, supervised by the ICO), its policy gives rights to people "based in the EU/ EEA/UK", and it has a separate US state notice.'
       parent: Cognism Limited
       hq: London, United Kingdom (registered office)
       sources:
         - https://www.cognism.com/en/privacy-policy
-      researched: "2026-10-25"
+      researched: "2026-12-17"
       guide: true
     - id: collateral-analytics
       name: Collateral Analytics, LLC
@@ -1281,8 +1282,13 @@ brokers:
       email: support@contactout.com
       website: https://www.contactout.com/
       opt_out_url: https://contactout.com/optout
-      region: us
+      region: global
       category: marketing
+      notes: 'Region global (2026-12-17): its own UK list page offers contact data for "31,659,586 United Kingdom''s trusted professionals".'
+      sources:
+        - https://contactout.com/privacy
+        - https://contactout.com/uk-email-list
+      researched: "2026-12-17"
     - id: contemporary-information
       name: CONTEMPORARY INFORMATION CORP.
       email: compliance@cicreports.com
@@ -2257,8 +2263,12 @@ brokers:
       email: privacy@hunter.io
       website: https://www.hunter.io/
       opt_out_url: https://hunter.io/claim
-      region: us
+      region: global
       category: marketing
+      notes: 'Region global (2026-12-17): its policy has GDPR rights for EEA and UK residents who are in its database and appoints EU and UK representatives.'
+      sources:
+        - https://hunter.io/privacy-policy
+      researched: "2026-12-17"
     - id: hybrid-theory
       name: Hybrid Theory
       email: ""
@@ -2747,8 +2757,13 @@ brokers:
       email: privacy@leadiq.com
       website: https://www.leadiq.com/
       opt_out_url: https://privacy.leadiq.com/privacy-center
-      region: us
+      region: global
       category: marketing
+      notes: 'Region global (2026-12-17): its policy has a GDPR section for EEA residents and its GDPR FAQ names legitimate interest as the lawful basis for its B2B contacts database.'
+      sources:
+        - https://leadiq.com/legal/privacy-policy
+        - https://leadiq.com/leadiq-gdpr-faq
+      researched: "2026-12-17"
     - id: leadloft
       name: Leadloft Inc.
       email: privacy@leadloft.com
@@ -2948,17 +2963,18 @@ brokers:
       category: marketing
     - id: lusha-systems
       name: Lusha Systems, Inc.
-      email: judi.crimmins@lusha.com
+      email: privacy@lusha.com
       website: https://www.lusha.com/
       opt_out_url: https://www.lusha.com/privacy-center/request-removal/
-      region: us
+      region: global
       category: marketing
+      notes: 'Rechecked 2026-12-17: the privacy notice names privacy@lusha.com for its privacy team and DPO (the previous address was a named person''s mailbox). Region global: the notice has an EEA, UK and Switzerland section and appoints Prighter as its UK/EU representative.'
       parent: Lusha Systems Inc.
       hq: Boston, Massachusetts, USA (registered office; incorporated in Delaware)
       verification: Verifies your identity before completing a request
       sources:
         - https://www.lusha.com/legal/privacy-notice/
-      researched: "2026-10-25"
+      researched: "2026-12-17"
       guide: true
     - id: m1-data-analytics
       name: M1 Data & Analytics, LLC
@@ -3584,9 +3600,12 @@ brokers:
       email: privacy@peopledatalabs.com
       website: https://www.peopledatalabs.com/
       opt_out_url: https://privacy.peopledatalabs.com/policies?name=privacy-center#people-data-labs-privacy-center
-      region: us
+      region: global
       category: marketing
-      notes: Reply confirms this inbox is monitored and points to the existing opt_out_url as the self-service option (2026-08-21).
+      notes: 'Reply confirms this inbox is monitored and points to the existing opt_out_url as the self-service option (2026-08-21). Region global (2026-12-17): section 13 of its policy, "EU/UK Privacy Contacts, Representatives, and Indirect Collection Notice", addresses people in the EEA and the UK.'
+      sources:
+        - https://privacy.peopledatalabs.com/policies?name=privacy-policy
+      researched: "2026-12-17"
     - id: peoplefindersdaas
       name: Peoplefindersdaas
       email: privacy@peoplefindersdaas.com
@@ -4051,11 +4070,15 @@ brokers:
       category: marketing
     - id: rocketreach
       name: Rocketreach, LLC
-      email: support@rocketreach.co
+      email: privacy@rocketreach.co
       website: https://www.rocketreach.co/
       opt_out_url: https://rocketreach.co/remove-profile
-      region: us
+      region: global
       category: marketing
+      notes: 'Rechecked 2026-12-17: the policy names privacy@rocketreach.co for its data protection officer. Region global: it relies on legitimate interests for people whose contact details appear in its services and names EU and UK representatives.'
+      sources:
+        - https://rocketreach.co/privacy
+      researched: "2026-12-17"
     - id: dealerx-partners
       name: Dealerx Partners LLC
       email: compliance@dealerx.com
@@ -4220,9 +4243,12 @@ brokers:
       email: ""
       website: https://www.seamless.ai/
       opt_out_url: https://preferences.seamless.ai/
-      region: us
+      region: global
       category: marketing
-      notes: Reply says the Privacy Request Center is the designated method and this address "does not respond to initial access, correction, deletion, or opt-out" requests (2026-08-21) - but does accept a follow-up email reply containing Full Name, Country/State, City, Email, and Phone if the portal can't be used.
+      notes: 'Reply says the Privacy Request Center is the designated method and this address "does not respond to initial access, correction, deletion, or opt-out" requests (2026-08-21) - but does accept a follow-up email reply containing Full Name, Country/State, City, Email, and Phone if the portal can''t be used. Region global (2026-12-17): its policy appoints GRCI Law Limited as UK representative and an EU representative for UK GDPR and GDPR requests.'
+      sources:
+        - https://seamless.ai/policies/privacy-policy
+      researched: "2026-12-17"
     - id: search-america
       name: Search America LLC
       email: dserrano@locateplus.com
@@ -4345,8 +4371,12 @@ brokers:
       email: help@snov.io
       website: https://www.snov.io/
       opt_out_url: https://snov.io/do-not-sell-my-personal-information
-      region: us
+      region: global
       category: marketing
+      notes: 'Region global (2026-12-17): its policy appoints an EU representative under Article 27 GDPR and records a legitimate interest assessment for processing third-party data.'
+      sources:
+        - https://snov.io/privacy-policy
+      researched: "2026-12-17"
     - id: social-catfish
       name: SOCIAL CATFISH LLC
       email: welcome@socialcatfish.com
@@ -4815,11 +4845,15 @@ brokers:
       category: marketing
     - id: uplead
       name: Uplead
-      email: techteam@uplead.com
+      email: support@uplead.com
       website: https://www.uplead.com/
       opt_out_url: https://www.uplead.com/opt-out/
-      region: us
+      region: global
       category: marketing
+      notes: 'Rechecked 2026-12-17: the policy gives support@uplead.com for rights requests. Region global: it has a section for individuals in the EEA or the UK covering its business profile data and appoints EDPO UK Ltd under Article 27 of the UK GDPR.'
+      sources:
+        - https://www.uplead.com/privacy/
+      researched: "2026-12-17"
     - id: usadata
       name: Usadata, Inc.
       email: support@usadata.com
@@ -5093,9 +5127,12 @@ brokers:
       email: privacy@apollo.io
       website: https://www.apollo.io/
       opt_out_url: https://www.apollo.io/privacy-policy/remove
-      region: us
+      region: global
       category: marketing
-      notes: Zenleads was folded into/rebranded as Apollo.io - its own contact and opt-out URL already route there directly (confirmed via Apollo.io's privacy-removal page).
+      notes: 'Zenleads was folded into/rebranded as Apollo.io - its own contact and opt-out URL already route there directly (confirmed via Apollo.io''s privacy-removal page). Region global (2026-12-17): section 11 of Apollo''s privacy policy, "Information for Residents of the European Economic Area, the UK, and Switzerland", covers people in its contributor database.'
+      sources:
+        - https://www.apollo.io/privacy-policy
+      researched: "2026-12-17"
     - id: zeotap-gmbh
       name: Zeotap GmbH
       email: privacy@zeotap.com
@@ -6960,9 +6997,13 @@ brokers:
       email: privacy@zoominfo.com
       website: https://www.zoominfo.com
       opt_out_url: https://www.zoominfo.com/trust-center/your-privacy
-      region: us
+      region: global
       category: marketing
-      notes: From the California and Oregon data-broker registries (2026); contact details as the broker filed them.
+      notes: 'From the California and Oregon data-broker registries (2026); contact details as the broker filed them. Region global (2026-12-17): ZoomInfo Ireland Limited''s EEA/UK/CH privacy policy covers individuals in its directory and names the ICO for people in the UK. Neither current policy shows privacy@zoominfo.com; both route requests to a privacy web form.'
+      sources:
+        - https://www.zoominfo.com/legal/privacy-policy
+        - https://www.zoominfo.com/legal/privacy-policy-global
+      researched: "2026-12-17"
     - id: ukphonebook
       name: UK Phonebook (Simunix Limited)
       email: dpo@simunix.com
@@ -8063,13 +8104,13 @@ brokers:
       email: privacy@prospeo.io
       website: https://www.prospeo.io
       opt_out_url: https://prospeo.io/opt-out
-      region: eu
+      region: global
       category: marketing
-      notes: B2B email and phone finder with its own contact dataset; the notice cites GDPR Art. 14(5)(b) and offers an opt-out/deletion form or email, honouring Art. 21 objections.
+      notes: 'B2B email and phone finder with its own contact dataset; the notice cites GDPR Art. 14(5)(b) and offers an opt-out/deletion form or email, honouring Art. 21 objections. Region global (2026-12-17): run by Defastra Tech Inc. (Toronto); the notice has EU and UK representatives alongside US state-law and Canadian sections, so its dataset is not Europe-only.'
       parent: Prospeo
       sources:
-        - https://www.prospeo.io/privacy-policy
-      researched: "2026-11-18"
+        - https://prospeo.io/privacy-policy
+      researched: "2026-12-17"
     - id: veeva-opendata
       name: Veeva OpenData
       email: eudpo@veeva.com
