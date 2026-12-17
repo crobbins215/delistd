@@ -8048,16 +8048,17 @@ brokers:
       name: CACI Limited
       email: compliance@caci.co.uk
       website: https://www.caci.co.uk
-      opt_out_url: https://www.caci.co.uk/data-privacy/consumer-hub
+      opt_out_url: https://www.caci.co.uk/data-privacy/privacy-policy/gdpr-suppression-form/
       region: eu
       category: marketing
-      notes: Holds UK consumer name-and-address data with actual, modelled and inferred attributes (Acorn segmentation, edited electoral register copy); compliance mailbox handles opt-out, erasure and objection, and the DPO is dpo@caci.co.uk; you stay on a suppression list after erasure.
+      notes: 'Holds UK consumer name-and-address data with actual, modelled and inferred attributes (Acorn segmentation, edited electoral register copy); compliance mailbox handles opt-out, erasure and objection, and the DPO is dpo@caci.co.uk; you stay on a suppression list after erasure. Rechecked 2026-12-17: /data-privacy/consumer-hub now redirects to a section of the privacy policy; the suppression form for removal from its products and client mailings is /data-privacy/privacy-policy/gdpr-suppression-form/.'
       countries:
         - GB
       parent: CACI Limited
       sources:
-        - https://www.caci.co.uk/data-privacy/consumer-hub
-      researched: "2026-11-18"
+        - https://www.caci.co.uk/data-privacy/privacy-policy/
+        - https://www.caci.co.uk/data-privacy/privacy-policy/gdpr-suppression-form/
+      researched: "2026-12-17"
     - id: prospeo
       name: Prospeo
       email: privacy@prospeo.io
@@ -11463,13 +11464,13 @@ brokers:
       website: https://www.auramediagroup.co.uk
       region: eu
       category: marketing
-      notes: UK data marketing agency that receives consumer data from sources and supplies it to clients. Its policy gives this mailbox for access, correction and "who was my data shared with" requests. The YourOffers brand is not named on the policy page.
+      notes: 'UK data marketing agency that receives consumer data from sources and supplies it to clients. Its policy gives this mailbox for access, correction and "who was my data shared with" requests. The YourOffers brand is not named on the policy page. Rechecked 2026-12-17: the policy (updated 27 October 2026) now names YourOffers.co.uk and its other brands.'
       countries:
         - GB
       parent: Aura Media Group Limited
       sources:
         - https://www.auramediagroup.co.uk/privacy-policy.html
-      researched: "2026-12-03"
+      researched: "2026-12-17"
     - id: batchdata
       name: BatchData
       email: ""
@@ -11659,12 +11660,12 @@ brokers:
       website: https://databubble.co.uk
       region: eu
       category: marketing
-      notes: UK B2B and B2C data broker. Its privacy policy gives this address for rights requests (the policy also has a misspelled info@databuble.co.uk for opt-out; use the correct one). It may ask for proof of identity.
+      notes: 'UK B2B and B2C data broker. Its privacy policy gives this address for rights requests, including objecting to the supply of your data to other organisations for direct marketing. It may ask for proof of identity. Rechecked 2026-12-17: the rewritten policy no longer has the misspelled info@databuble.co.uk.'
       sources:
         - https://databubble.co.uk
         - https://databubble.co.uk/b2c-data/
         - https://databubble.co.uk/privacy-policy/
-      researched: "2026-12-03"
+      researched: "2026-12-17"
     - id: data-hq
       name: Data HQ Limited
       email: compliance@datahq.co.uk
@@ -11731,12 +11732,12 @@ brokers:
       email: compliance@data-broker.co.uk
       website: https://www.data-broker.co.uk
       region: eu
-      category: marketing
-      notes: UK B2B and consumer list broker. Its FAQ says to email this address and it will contact buyers and opt you out.
+      category: data-intermediary
+      notes: UK B2B list broker that introduces data buyers to data owners. Its FAQ says "Databroker does not own any data ourselves, we are an independent broker between the owner and the marketer", and its consumer data page says no B2C data passes through it. If it supplied your details it will contact the buyer and opt you out, via this address (rechecked 2026-12-17).
       sources:
-        - https://www.data-broker.co.uk
+        - https://www.data-broker.co.uk/privacy-policy/
         - https://www.data-broker.co.uk/frequently-asked-questions/
-      researched: "2026-12-03"
+      researched: "2026-12-17"
     - id: datacentric
       name: Datacentric (ACCUMIN INTELLIGENCE, S.L.U.)
       email: privacidad.datacentric@accumin.com
@@ -11922,10 +11923,10 @@ brokers:
       website: https://pmdsc.co.uk
       region: eu
       category: data-intermediary
-      notes: UK lead and data broker that supplies consumer data from sources to buyers. Its privacy policy PDF also lists enquiries@pmdsc.co.uk and says it keeps a suppression file.
+      notes: 'UK lead and data broker that supplies consumer data from sources to buyers. Its privacy policy PDF also lists enquiries@pmdsc.co.uk and says it keeps a suppression file. Rechecked 2026-12-17: the homepage now links privacy policy version 2026.d (updated 25/02/2026); the older /PMDSCPrivacyPolicy.pdf is version 2024.c with a superseded registered office.'
       sources:
-        - https://pmdsc.co.uk/PMDSCPrivacyPolicy.pdf
-      researched: "2026-12-03"
+        - https://pmdsc.co.uk/wp-content/uploads/2026/12/PMDSCPrivacyPolicy.2026.d_v2.pdf
+      researched: "2026-12-17"
     - id: markedsdata
       name: Portalen Gruppen AS (Markedsdata)
       email: slett@reply.varsel.markedsdata.no
@@ -11997,16 +11998,16 @@ brokers:
       researched: "2026-12-03"
     - id: sagacity-my-data-choices
       name: Sagacity Solutions Limited (My Data Choices)
-      email: dpo@sagacitysolutions.co.uk
+      email: dpo@mydatachoices.co.uk
       website: https://www.mydatachoices.co.uk
       opt_out_url: https://www.mydatachoices.co.uk/Suppress
       region: eu
       category: data-intermediary
-      notes: UK data and analytics supplier that shares data with marketing and ad-tech clients (it also licenses to UKPhonebook.com). Use the suppression form or the DPO email.
+      notes: 'UK data and analytics supplier that shares data with marketing and ad-tech clients (it also licenses to UKPhonebook.com). Use the suppression form or the DPO email. Rechecked 2026-12-17: the privacy page now gives dpo@mydatachoices.co.uk for rights requests and the DPO, and no longer names dpo@sagacitysolutions.co.uk.'
       sources:
-        - https://www.mydatachoices.co.uk/Privacy
+        - https://www.mydatachoices.co.uk/privacy
         - https://www.mydatachoices.co.uk/Suppress
-      researched: "2026-12-03"
+      researched: "2026-12-17"
     - id: saz-services
       name: SAZ Services AG
       email: datenschutz.ch@saz.com
@@ -12035,16 +12036,19 @@ brokers:
       researched: "2026-12-03"
     - id: seawave-media
       name: Seawave Media Ltd
-      email: manager@seawavemedia.com
+      email: tulip@seawavemedia.com
       website: https://seawavemedia.com
       opt_out_url: https://seawavemedia.com/data-removal/
       region: eu
       category: marketing
-      notes: UK consumer and business data lists. Its privacy policy page still shows an old zestwebsolutions.com address for the same mailbox; the current data page states this address.
+      notes: 'UK consumer and business data lists. Its privacy policy page still shows an old zestwebsolutions.com address for the same mailbox; the current data page states this address. Rechecked 2026-12-17: the compliance page says requests "should be addressed to tulip@seawavemedia.com"; manager@seawavemedia.com is only the site''s customer-service contact. Country scope from its data removal page: "We only hold data relating to UK residents."'
+      countries:
+        - GB
       sources:
+        - https://seawavemedia.com/compliance/
+        - https://seawavemedia.com/data-removal/
         - https://seawavemedia.com/services/data/uk-consumer-data/
-        - https://seawavemedia.com/privacy-policy/
-      researched: "2026-12-08"
+      researched: "2026-12-17"
     - id: selectabase
       name: Selectabase Limited
       email: ""
@@ -12086,14 +12090,16 @@ brokers:
       name: TwentyCi Data Ltd
       email: dataprotection@twentyci.co.uk
       website: https://www.twentyci.co.uk
+      opt_out_url: https://www.twentyci.co.uk/opt-out/
       region: eu
       category: data-intermediary
-      notes: UK homemover and property-trigger data; for some clients it appends personal data (name, email) from third-party suppliers. Its policy also has a restriction-of-processing form.
+      notes: 'UK homemover and property-trigger data; for some clients it appends personal data (name, email) from third-party suppliers. Its policy also has a restriction-of-processing form. Rechecked 2026-12-17: the policy points to an opt-out form for source requests, access requests and stopping communications.'
       countries:
         - GB
       sources:
         - https://www.twentyci.co.uk/data-privacy-policy/
-      researched: "2026-12-03"
+        - https://www.twentyci.co.uk/opt-out/
+      researched: "2026-12-17"
     - id: dcs-amerifind
       name: DCS Information Systems (Dallas Computer Services)
       email: privacy@dcsinfosys.com
@@ -12421,12 +12427,14 @@ brokers:
       name: Lloyd James Media Ltd (RESIDENT)
       email: compliance@lloydjames.com
       website: https://www.lloydjames.com
+      opt_out_url: https://www.lloydjames.com/unsubscribe
       region: eu
       category: marketing
-      notes: Trades as Lloyd James Data Consultancy. Marketing-services company whose data goes to named client brands; privacy policy updated 2025-12-08.
+      notes: 'Trades as Lloyd James Data Consultancy. Marketing-services company whose data goes to named client brands; privacy policy updated 2025-12-08. Rechecked 2026-12-17: the site has an unsubscribe form that removes you from its database.'
       sources:
         - https://www.lloydjames.com/Dc/lloyd-james-media-privacy-policy.pdf
-      researched: "2026-12-03"
+        - https://www.lloydjames.com/unsubscribe
+      researched: "2026-12-17"
     - id: marketing-lists-uk
       name: Marketing Lists Limited
       email: compliance@marketinglists.co.uk
