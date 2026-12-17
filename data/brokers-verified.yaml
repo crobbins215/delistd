@@ -602,7 +602,7 @@ brokers:
       opt_out_url: https://www.ukphonebook.com/remove-me
       region: eu
       category: people-search
-      notes: 'The privacy notice says third-party removal requests sent by email are referred to its removal form, so use the opt_out_url if the email gets no result. It does not say it holds UK data only, so it is not country-scoped. Verified 2026-12-17: UK people-search directory (Simunix Ltd) built from directory enquiries, the open electoral register, Companies House and licensed consumer data.'
+      notes: 'The privacy notice says third-party removal requests sent by email are referred to its removal form, so use the opt_out_url if the email gets no result. Its notice does not say it holds UK data only; the GB scope rests on its UK sources (directory enquiries, electoral register, Companies House), not on a statement from the company. Verified 2026-12-17: UK people-search directory (Simunix Ltd) built from directory enquiries, the open electoral register, Companies House and licensed consumer data.'
       countries:
         - GB
       parent: Simunix Limited
@@ -628,7 +628,7 @@ brokers:
       opt_out_url: https://www.caci.co.uk/data-privacy/privacy-policy/gdpr-suppression-form/
       region: eu
       category: marketing
-      notes: 'Holds UK consumer name-and-address data with actual, modelled and inferred attributes (Acorn segmentation, edited electoral register copy); compliance mailbox handles opt-out, erasure and objection, and the DPO is dpo@caci.co.uk; you stay on a suppression list after erasure. Rechecked 2026-12-17: /data-privacy/consumer-hub now redirects to a section of the privacy policy; the suppression form for removal from its products and client mailings is /data-privacy/privacy-policy/gdpr-suppression-form/. Verified 2026-12-17: UK consumer data and segmentation company; its policy says it provides names and addresses to clients to mail people who are not their customers.'
+      notes: 'Holds UK consumer name-and-address data with actual, modelled and inferred attributes (Acorn segmentation, edited electoral register copy); compliance mailbox handles opt-out, erasure and objection, and the DPO is dpo@caci.co.uk; you stay on a suppression list after erasure. Rechecked 2026-12-17: /data-privacy/consumer-hub now redirects to a section of the privacy policy; the suppression form for removal from its products and client mailings is /data-privacy/privacy-policy/gdpr-suppression-form/. Verified 2026-12-17: UK consumer data and segmentation company; its policy says it provides names and addresses to clients to mail people who are not currently using their products or services.'
       countries:
         - GB
       parent: CACI Limited
@@ -678,10 +678,10 @@ brokers:
       website: https://www.surveys.co.uk
       region: eu
       category: marketing
-      notes: 'UK consumer survey and marketing data company (Worthi.org, Surveys.co.uk, Consumer Lifestyles, ThePrizeFinder). Its policy of 17 Sep 2026 names this address for rights requests and the DPO. Verified 2026-12-17: UK survey and consumer data company whose policy says it shares details with selected companies to contact you by phone and post.'
+      notes: 'UK consumer survey and marketing data company (Worthi.org, Surveys.co.uk, Consumer Lifestyles, ThePrizeFinder). Its policy (last updated 17 December 2026) names this address for rights requests and the DPO. Verified 2026-12-17: UK survey and consumer data company whose policy says it shares details with selected companies to contact you by phone and post.'
       parent: DM Ltd
       sources:
-        - https://www.surveys.co.uk/docs/privacypolicy_surveys.pdf
+        - https://www.surveys.co.uk/docs/PrivacyPolicy_Surveys.pdf
       researched: "2026-12-17"
     - id: dbs-datamarketing
       name: DBS Datamarketing Ltd
@@ -724,7 +724,7 @@ brokers:
       website: https://myoffers.co.uk
       region: eu
       category: marketing
-      notes: 'UK prize-draw and offers site. Its privacy statement (effective 2026-05-13) says it shares data with group brands, marketing service providers and named clients, and gives this address for withdrawing consent and rights requests. It keeps a do-not-contact list after an erasure request. Verified 2026-12-17: UK offers site whose policy says registration data is shared with third parties.'
+      notes: UK prize-draw and offers site. Its privacy statement (effective 2026-05-13) says it shares data with group brands, marketing service providers and named clients, and gives this address for withdrawing consent and rights requests. It keeps a do-not-contact list after an erasure request. Not re-read on 2026-12-17 (the page is rendered by JavaScript and a scripted fetch returns no policy text), so these points are as recorded on 2026-12-03 and still need a check in a browser.
       countries:
         - GB
       sources:
