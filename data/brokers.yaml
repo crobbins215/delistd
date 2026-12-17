@@ -12167,7 +12167,7 @@ brokers:
       website: https://118group.co.uk
       region: eu
       category: marketing
-      notes: Licenses UK business data, "all the actively trading businesses in the UK" with about 1.4 million named contacts. Its own privacy pages did not load; this address is the data protection officer on its ICO register entry Z1704185 (2026-12-17), which also lists the trading name 118 Information.
+      notes: 'Licenses UK business data: its business-data page says "Comprising of all the actively trading businesses in the UK" and lists 1.4 million contacts. Its own privacy pages did not load. compliance@118group.co.uk comes from the data protection officer contact on its ICO register entry Z1704185, not from the company''s own site; the entry also lists the trading name 118 Information (2026-12-17). Unverified by the reviewer: the ICO site blocked automated access.'
       countries:
         - GB
       parent: 118 Data Resource Limited
