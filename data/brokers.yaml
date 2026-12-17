@@ -12022,12 +12022,13 @@ brokers:
       website: https://prospectingforgold.co.uk
       region: eu
       category: marketing
-      notes: 'Wealth-screening database of high net worth individuals for fundraisers; its privacy statement names this address for questions and deletion requests (2026-12-17). Country scope from its database page: about 270,000 high net worth and well-connected individuals "based in the UK".'
+      notes: 'Wealth-screening database of high net worth individuals for fundraisers. Its privacy policy says "You may ask us to delete your contact information at any time by emailing us at" this address (2026-12-17). Its wealth-screening page cites over 270,000 high net worth individuals and says data stays in the UK; the policy describes the people it researches as the top 1%-3% by wealth in the UK. Neither page says the individuals are "based in the UK", so the GB scope is inferred.'
       countries:
         - GB
       parent: Prospecting for Gold Limited
       sources:
         - https://prospectingforgold.co.uk/privacy-policy/
+        - https://prospectingforgold.co.uk/prospect-research/wealth-screening/
       researched: "2026-12-17"
     - id: marketscan
       name: Marketscan
