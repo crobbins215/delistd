@@ -32,7 +32,7 @@ internal/
   bounces, country, dpa, datadir, fsutil, reclassify   small helpers
   imaptest, smtptest, testenv                          test-only servers and helpers
 data/              brokers.yaml (1,346 entries at 3.2: 1,069 with an email, 277 form-only, 230 scoped
-                   by country; embedded via embed.go), brokers-verified.yaml (59), authorities.yaml (50),
+                   by country; embedded via embed.go), brokers-verified.yaml (81), authorities.yaml (50),
                    social.yaml (account deletion checklist, 1,589 services)
 scripts/           covgate (CI coverage gate), docs-versions, import-registries,
                    stylesnap (CSS regression tool), a11y/ (axe scan)
