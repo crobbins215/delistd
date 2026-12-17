@@ -11948,7 +11948,7 @@ brokers:
       website: https://www.driven-ms.co.uk
       region: eu
       category: marketing
-      notes: 'UK B2B data supplier whose Business118 privacy policy (PDF) says it maintains "our business database of UK business location information" and provides it to clients. The policy gives its email address as customer.services@driven-ms.co.uk (used here), but its direct marketing and employee sections print customer.service@driven-ms.co.uk (no "s"), so a bounce on one spelling means try the other. It names its data protection officer as Robert Watson at Rob@driven-ms.co.uk, or by post to 50 High Street, Mold, Flintshire, CH7 1BH (2026-12-17).'
+      notes: UK B2B data supplier whose Business118 privacy policy (PDF) says it maintains "our business database of UK business location information" and provides it to clients. The policy gives its email address as customer.services@driven-ms.co.uk (used here), but its direct marketing and employee sections print customer.service@driven-ms.co.uk (no "s"), so a bounce on one spelling means try the other. It names its data protection officer as Robert Watson at Rob@driven-ms.co.uk, or by post to 50 High Street, Mold, Flintshire, CH7 1BH (2026-12-17).
       countries:
         - GB
       parent: Driven Marketing Services Ltd
@@ -12022,7 +12022,7 @@ brokers:
       website: https://prospectingforgold.co.uk
       region: eu
       category: marketing
-      notes: 'Wealth-screening database of high net worth individuals for fundraisers. Its privacy policy says "You may ask us to delete your contact information at any time by emailing us at" this address (2026-12-17). Its wealth-screening page cites over 270,000 high net worth individuals and says data stays in the UK; the policy describes the people it researches as the top 1%-3% by wealth in the UK. Neither page says the individuals are "based in the UK", so the GB scope is inferred.'
+      notes: Wealth-screening database of high net worth individuals for fundraisers. Its privacy policy says "You may ask us to delete your contact information at any time by emailing us at" this address (2026-12-17). Its wealth-screening page cites over 270,000 high net worth individuals and says data stays in the UK; the policy describes the people it researches as the top 1%-3% by wealth in the UK. Neither page says the individuals are "based in the UK", so the GB scope is inferred.
       countries:
         - GB
       parent: Prospecting for Gold Limited
