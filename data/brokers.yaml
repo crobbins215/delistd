@@ -10670,7 +10670,7 @@ brokers:
       website: https://www.ukmarketingmanagement.com
       region: global
       category: marketing
-      notes: UK direct marketing agency and list broker; its privacy policy says it is a "data broker and email broadcaster" that licenses or sells data, with UK and international lists. The DPO address is masked by an anti-spam plugin on the page and was read from the live page (2026-12-17).
+      notes: UK direct marketing agency; its privacy policy calls it a "data broker and email broadcaster" and says it facilitates the licensing or selling of professional business contact information to authorised resellers. The DPO address is masked on the policy page (da**@...nt.com); this address fits the mask but the full form was not independently confirmed (2026-12-17).
       parent: UK Marketing Management Limited
       sources:
         - https://www.ukmarketingmanagement.com/privacy-policy/
@@ -10681,7 +10681,7 @@ brokers:
       website: https://wrm-media.com
       region: global
       category: marketing
-      notes: Prize-draw sites whose policy says it shares data with third-party companies and listed marketing services providers; it offers postal addresses for households in the UK, Australia, France and Spain. The policy gives this address to amend or delete your details (2026-12-17).
+      notes: Prize-draw sites whose policy says it shares data with third-party companies and listed marketing services providers. Email and SMS data are released to third parties only with positive consent; telephone data goes to selected partners where TPS-checked. Its homepage advertises postal addresses for over 9.7 million households across the UK, Australia, France and Spain (global scope), though its own key-facts table lists UK, ES, NZ and AU. The policy gives this address to amend or delete your details (2026-12-17).
       parent: WRM Media Ltd
       sources:
         - https://prizereactor.co.uk/privacy-policy
@@ -10707,7 +10707,7 @@ brokers:
       opt_out_url: https://www.thepreference.center
       region: global
       category: marketing
-      notes: Survey and offer sites (Social Surveys, On The Dot Media) whose policy says it shares data for commercial gain with third parties and passes it to clients for marketing; it advertises a UK file of over 65 million people plus US and rest-of-world data. US company (Dover, Delaware), ICO registration ZA762091. Its DPO is The Preference Centre Ltd at this address; the address is built by JavaScript on the policy page and was read in a browser (2026-12-17).
+      notes: Survey and offer sites (Social Surveys, On The Dot Media) whose policy says it shares data for commercial gain with third parties and passes it to clients for marketing; it advertises a UK file of over 65 million people plus US and rest-of-world data. US company (Dover, Delaware), ICO registration ZA762091. Its DPO is The Preference Centre Ltd (the policy, hosted on our-privacy-policy.com and embedded in the site, lists the DPO email as "N/A"); this address could not be confirmed from the policy or site, so verify in a browser (2026-12-17).
       parent: Newscore Media LLC
       sources:
         - https://www.newscoremedia.com/privacy
@@ -10729,7 +10729,7 @@ brokers:
       website: https://www.web-clubs.co.uk
       region: eu
       category: marketing
-      notes: UK consumer and business clubs (about 1.75 million consumer members) whose policy says it shares personal data with third parties for commercial purposes, and that they may share it further. The policy gives this address to unsubscribe or object to processing (2026-12-17).
+      notes: UK consumer and business clubs (its homepage says over 1.75 million consumer members) whose policy says it shares personal data with third parties for commercial purposes, and that they may share it further. The policy gives this address to unsubscribe or object to processing (2026-12-17).
       parent: Web-Clubs Digital Limited
       sources:
         - https://www.web-clubs.co.uk/privacy-policy/
@@ -10767,7 +10767,7 @@ brokers:
       opt_out_url: https://www.thepreference.center/#remove
       region: eu
       category: marketing
-      notes: Its site says it shares data with data brokers and marketing service providers, including Experian, who use it to create profiles. Indian company, ICO registration ZB298603. Its policy names The Preference Centre Ltd as DPO; this DPO address is from its ICO register entry (2026-12-17), as the policy lists the controller's own email as "N/A".
+      notes: Its site says it shares data with data brokers and marketing service providers, including Experian, who use it to create profiles. Indian company, ICO registration ZB298603 (confirmed in its policy). Its policy names The Preference Centre Ltd as DPO and lists the email as "N/A"; this DPO address was reported from its ICO register entry, which could not be fetched to confirm it (2026-12-17).
       parent: Email Management PVT Ltd
       sources:
         - https://promotionalsender.co.uk
@@ -10780,7 +10780,7 @@ brokers:
       opt_out_url: https://www.thepreference.center/#remove
       region: eu
       category: marketing
-      notes: 'Its site says it shares data with data brokers and marketing service providers, including Experian, who use it to create profiles. Dutch company, ICO registration ZB298606. No email is published: the policy lists the controller''s email as "N/A" and names The Preference Centre Ltd as DPO, whose removal form is the opt-out (2026-12-17).'
+      notes: 'Its site says it shares data with data brokers and marketing service providers, including Experian, who use it to create profiles. Dutch company, ICO registration ZB298606 (confirmed in its policy). No email is published: the policy lists the controller''s email as "N/A" and names The Preference Centre Ltd as DPO, whose removal form is the opt-out (2026-12-17).'
       parent: Global Telemarketing Service BV
       sources:
         - https://i-dealmobile.co.uk
@@ -10792,7 +10792,7 @@ brokers:
       website: https://www.veriform.co.uk
       region: eu
       category: marketing
-      notes: UK lead-generation sites whose policy says it may pass your data to site sponsors, brand or data partners for direct marketing by post, email and phone. The policy gives this address, for the attention of its data protection contact, for rights requests (2026-12-17).
+      notes: UK lead-generation sites whose policy says it may pass your data to site sponsors, brand or data partners for direct marketing by post, email and phone, only where you have given consent (it also cites legitimate interests for some processing). The policy gives this address, for the attention of its data protection contact, for rights requests (2026-12-17).
       parent: Veriform Limited
       sources:
         - https://www.veriform.co.uk/privacy-policy.php
@@ -10803,7 +10803,7 @@ brokers:
       website: https://www.gdsidm.com
       region: eu
       category: marketing
-      notes: Consumer and property data (the Orchard database and The UK Property File), a division of Paragon Peterborough Ltd, which its policy names as controller. The policy gives this address, to the Compliance Manager, for personal data issues (2026-12-17).
+      notes: Consumer and property data (the Orchard database and The UK Property File), a division of Paragon Peterborough Ltd, which its policy names as controller. The policy says it may provide partner-supplied data to marketing services organisations, agencies, brokers and brands, relying mainly on legitimate interests. The policy gives this address, to the Compliance Manager, for personal data issues (2026-12-17).
       parent: Paragon Peterborough Limited
       sources:
         - https://www.gdsidm.com/privacy-policy
