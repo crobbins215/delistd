@@ -6976,7 +6976,7 @@ brokers:
       parent: Simunix Limited
       sources:
         - https://www.ukphonebook.com/privacy
-      researched: "2026-11-18"
+      researched: "2026-12-17"
     - id: acxiom-uk
       name: Acxiom Limited (UK)
       email: ukenquiries@acxiom.com
@@ -11534,7 +11534,7 @@ brokers:
       parent: Blue Volt Marketing Ltd
       sources:
         - https://ukbestoffers.co.uk/privacy.php
-      researched: "2026-12-03"
+      researched: "2026-12-17"
     - id: bpost
       name: bpost (SelectPost)
       email: ""
@@ -11589,7 +11589,7 @@ brokers:
       parent: Choose Leads Limited
       sources:
         - https://www.chooseleads.co.uk/img/2025/03/privacy_policy.pdf
-      researched: "2026-12-03"
+      researched: "2026-12-17"
     - id: cleanlist
       name: Cleanlist
       email: privacy@cleanlist.ca
@@ -11642,7 +11642,7 @@ brokers:
       sources:
         - https://www.corpdata.co.uk
         - https://www.corpdata.co.uk/about-us-privacy-statement
-      researched: "2026-12-03"
+      researched: "2026-12-17"
     - id: cotality-au
       name: Cotality Australia (RP Data Pty Ltd, formerly CoreLogic)
       email: AU-Privacy@cotality.com
@@ -11678,7 +11678,7 @@ brokers:
       sources:
         - https://datahq.co.uk
         - https://datahq.co.uk/legal/privacy-notice-for-business-database
-      researched: "2026-12-03"
+      researched: "2026-12-17"
     - id: data-locator-group
       name: Data Locator Group Ltd (Consumer Lifestyles, Surveys.co.uk)
       email: compliance@dlg.co.uk
@@ -11689,7 +11689,7 @@ brokers:
       parent: DM Ltd
       sources:
         - https://www.surveys.co.uk/docs/privacypolicy_surveys.pdf
-      researched: "2026-12-03"
+      researched: "2026-12-17"
     - id: data-mailing
       name: Data Mailing (Unidata Serviços Processamento de Dados Ltda.)
       email: privacidade@datamailing.com.br
@@ -11713,7 +11713,7 @@ brokers:
       sources:
         - https://dmlconnect.com
         - https://dmlconnect.com/privacy-policy
-      researched: "2026-12-03"
+      researched: "2026-12-17"
     - id: data-on-demand
       name: Data OD Ltd (Data on Demand)
       email: MyInfo@DataOnDemand.co.uk
@@ -11726,7 +11726,7 @@ brokers:
       sources:
         - https://dataondemand.co.uk
         - https://dataondemand.co.uk/privacy-policy/
-      researched: "2026-12-03"
+      researched: "2026-12-17"
     - id: databroker-uk
       name: Databroker Ltd
       email: compliance@data-broker.co.uk
@@ -11765,7 +11765,7 @@ brokers:
         - https://dbsdata.co.uk
         - https://dbsdata.co.uk/remove-my-details/
         - https://dbsdata.co.uk/trading-business-and-consumer-data/
-      researched: "2026-12-03"
+      researched: "2026-12-17"
     - id: direct100
       name: Direct100
       email: geral@direct100.mobi
@@ -12062,7 +12062,7 @@ brokers:
       sources:
         - https://www.selectabase.co.uk/privacy-policy/
         - https://www.selectabase.co.uk/data-protection/data-optout/
-      researched: "2026-12-03"
+      researched: "2026-12-17"
     - id: selekt-markedsdata
       name: Selekt Markedsdata AS
       email: kildeservice@selekt.no
@@ -12454,7 +12454,7 @@ brokers:
       notes: Prize-draw sites whose policy (updated 2026-11-26) says it shares data with listed marketing services providers for marketing and profiling.
       sources:
         - https://www.activeyou.co.uk/documents/privacy
-      researched: "2026-12-03"
+      researched: "2026-12-17"
     - id: mdeg
       name: Mdeg Limited
       email: compliance@mdeg.co.uk
@@ -12464,7 +12464,7 @@ brokers:
       notes: Builds its database from partners (competition, comparison and offer sites) and supplies data to clients and service providers. Opt-out is by email or post, with no form.
       sources:
         - https://mdeg.co.uk/privacy-policy/
-      researched: "2026-12-03"
+      researched: "2026-12-17"
     - id: media-information-systems-de
       name: Media Information Systems Deutschland GmbH
       email: datenschutz@mis-online.ch
@@ -12514,7 +12514,7 @@ brokers:
       sources:
         - https://omnisdata.co.uk/data-usage/
         - https://omnisdata.co.uk/remove-my-details/
-      researched: "2026-12-03"
+      researched: "2026-12-17"
     - id: lead-lists
       name: Lead Lists (JBCC Enterprises Pty Ltd)
       email: suppressions@leadlists.com.au
@@ -12539,4 +12539,4 @@ brokers:
         - GB
       sources:
         - https://myoffers.co.uk/privacy-statement/
-      researched: "2026-12-03"
+      researched: "2026-12-17"
