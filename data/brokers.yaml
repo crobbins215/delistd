@@ -3614,7 +3614,7 @@ brokers:
       opt_out_url: https://privacy.peopledatalabs.com/policies?name=privacy-center#people-data-labs-privacy-center
       region: global
       category: marketing
-      notes: Reply confirms this inbox is monitored and points to the existing opt_out_url as the self-service option (2026-08-21). Region global (2026-12-17), from the PR author's reading of section 13 of its policy ("EU/UK Privacy Contacts, Representatives, and Indirect Collection Notice"); not independently verified, the policy page is a JavaScript app that could not be fetched.
+      notes: Reply confirms this inbox is monitored and points to the existing opt_out_url as the self-service option (2026-08-21). Region global (2026-12-17), from section 13 of its policy ("EU/UK Privacy Contacts, Representatives, and Indirect Collection Notice") covers individuals in the EEA, UK and Switzerland. DPO dpo@peopledatalabs.com, EU representative EUrepresentative.peopledatalabs@twobirds.com (Bird & Bird, Brussels), UK representative UKrepresentative.peopledatalabs@twobirds.com (Bird & Bird, London). Section 13 also points to a separate GDPR/UK GDPR Article 14 notice for indirect collection.
       sources:
         - https://privacy.peopledatalabs.com/policies?name=privacy-policy
       researched: "2026-12-17"
