@@ -11961,7 +11961,7 @@ brokers:
       website: https://www.electricmarketing.co.uk
       region: eu
       category: marketing
-      notes: 'B2B data compiler whose privacy notice describes "compiling a database of business contacts to be used by Electric Marketing''s clients" and names this address for its data protection officer (2026-12-17). Country scope from the same notice: it processes data on "decision makers and budget holders in medium-to-large organisations in the UK".'
+      notes: 'B2B data compiler whose privacy notice describes "compiling a database of business contacts to be used by Electric Marketing''s clients". The contact block names Melissa Mackey as data protection officer, with this email address and a postal address (22 John St, London WC1N 2BY) that the notice does not label further (2026-12-17). Country scope from the same notice: it processes data on "decision makers and budget holders in medium-to-large organisations in the UK".'
       countries:
         - GB
       parent: Electric Marketing Limited
@@ -12036,7 +12036,7 @@ brokers:
       website: https://www.marketscan.co.uk
       region: eu
       category: marketing
-      notes: B2B data supplier (Megabase, over 3 million UK businesses) whose policy says it licenses company and business contact information for marketing, and names this address for access, erasure and objection (2026-12-17).
+      notes: 'B2B data supplier: its privacy policy says the Marketscan Megabase is "a unique database of over 3 million UK businesses" with data licensed from Dun and Bradstreet and Corpdata, and its policy links "contacting us directly" for objections and consent withdrawal from sole traders and partnerships. The address dataprotection@marketscan.co.uk appears only in that link''s target, not as visible text, so confirm it before relying on it. Registered office: Enterprise Centre, Terminus Road, Chichester, PO19 8FY (2026-12-17).'
       parent: Marketscan Data Solutions Ltd
       sources:
         - https://www.marketscan.co.uk/privacy-policy/
