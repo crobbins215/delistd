@@ -12291,7 +12291,9 @@ brokers:
       website: https://crediva.co.uk
       region: eu
       category: financial-b2b
-      notes: FCA-authorised UK credit reference agency in the LexisNexis Risk Solutions group, built from the electoral register and other UK sources. Its processing notice says "You can email us at enquiry@crediva.co.uk to submit your request" (2026-12-17). Credit reference data is usually retained under a legal basis, so expect erasure to be refused for that data.
+      notes: 'FCA-authorised UK consumer credit reference agency in the LexisNexis Risk Solutions group, built from the electoral register and other UK sources. Its processing notice says "You can email us at" its enquiry address "to submit your request online" (2026-12-17). Country scope from the same notice: "Crediva provides UK consumer credit reference services". The notice also says "In many cases, it won''t be appropriate for the CRAs to restrict or to stop processing or delete bureau data", so expect erasure to be refused for credit file data.'
+      countries:
+        - GB
       parent: Crediva Limited
       sources:
         - https://crediva.co.uk/processing-notice/
