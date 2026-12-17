@@ -724,7 +724,7 @@ brokers:
       website: https://myoffers.co.uk
       region: eu
       category: marketing
-      notes: UK prize-draw and offers site. Its privacy statement (effective 2026-05-13) says it shares data with group brands, marketing service providers and named clients, and gives this address for withdrawing consent and rights requests. It keeps a do-not-contact list after an erasure request. Not re-read on 2026-12-17 (the page is rendered by JavaScript and a scripted fetch returns no policy text), so these points are as recorded on 2026-12-03 and still need a check in a browser.
+      notes: UK prize-draw and offers site. Its privacy statement (effective 2026-05-13) says it shares data with group brands, marketing service providers and named clients, and gives this address for withdrawing consent and rights requests. It keeps a do-not-contact list after an erasure request. Policy re-read in full on 2026-12-17 and confirmed, including that rights requests go to the same address, that it also supplies tracing and ID-verification clients (20 years, basic name, date of birth and contact details) and that it keeps a suppression list. It is a UK operation (Watford, TPS and MPS rules), so the GB scope rests on that; a few of its clients are outside the UK and EEA.
       countries:
         - GB
       sources:
