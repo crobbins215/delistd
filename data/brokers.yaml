@@ -2739,11 +2739,16 @@ brokers:
       notes: Opt-out URL https://l2political.com/california-privacy-rights-for-california-residents-only/ returns 404 (2026-10-04) - cleared, needs a current form.
     - id: lead411
       name: Lead411 Corporation
-      email: lead411_privacy@l4mail.com
+      email: support@lead411.io
       website: https://www.lead411.com/
       opt_out_url: https://www.lead411.com/your-privacy-choices/
       region: us
       category: marketing
+      notes: 'Rechecked 2026-12-17: the privacy policy and privacy choices page give support@lead411.io for requests; lead411_privacy@l4mail.com appears on neither.'
+      sources:
+        - https://www.lead411.com/privacy-policy/
+        - https://www.lead411.com/your-privacy-choices/
+      researched: "2026-12-17"
     - id: leadcrunch
       name: Leadcrunch
       email: privacy@getrev.ai
@@ -6596,10 +6601,14 @@ brokers:
       name: ProspectBase UK Limited
       email: privacy@prospectbase.com
       website: https://www.prospectbase.com
-      opt_out_url: https://www.prospectbase.com
+      opt_out_url: https://www.prospectbase.com/opt-out
       region: global
       category: marketing
-      notes: From the California data-broker registry (2026); contact details as the broker filed them.
+      notes: 'From the California data-broker registry (2026); contact details as the broker filed them. Rechecked 2026-12-17: its UK privacy policy names privacy@prospectbase.com, and /opt-out is the form for people who want to leave its database.'
+      sources:
+        - https://www.prospectbase.com/legal/privacy-policy-uk
+        - https://www.prospectbase.com/opt-out
+      researched: "2026-12-17"
     - id: publicrecordcom-llc
       name: PublicRecordCom, LLC
       email: compliance@publicrecord.com
@@ -7845,14 +7854,14 @@ brokers:
       name: Kaspr
       email: privacy@kaspr.io
       website: https://www.kaspr.io
-      opt_out_url: https://www.kaspr.io/privacy
+      opt_out_url: https://kaspr.privacy.saymine.io/kaspr
       region: eu
       category: marketing
-      notes: French contact-data tool whose policy says business profiles of non-users are shared with customers; opt-out is by a form linked in section 3 of the policy or by email.
+      notes: 'French contact-data tool whose policy says business profiles of non-users are shared with customers; opt-out is by a form linked in section 3 of the policy or by email. Rechecked 2026-12-17: the policy moved to /privacy-policy and its opt-out form is now the Saymine privacy portal.'
       parent: KASPR SAS
       sources:
-        - https://www.kaspr.io/privacy
-      researched: "2026-11-18"
+        - https://www.kaspr.io/privacy-policy
+      researched: "2026-12-17"
     - id: zecible
       name: Zecible
       email: confidentialite@zecible.fr
