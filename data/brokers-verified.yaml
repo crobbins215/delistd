@@ -487,7 +487,9 @@ brokers:
       website: https://mdeg.co.uk
       region: eu
       category: marketing
-      notes: 'Builds its database from partners (competition, comparison and offer sites) and supplies data to clients and service providers. Opt-out is by email or post, with no form. Verified 2026-12-17: UK consumer data supplier; its policy says it compiles its database from partner competition, comparison and offer sites and may supply the data to clients.'
+      notes: 'Builds its database from partners (competition, comparison and offer sites) and supplies data to clients and service providers. Opt-out is by email or post, with no form. Verified 2026-12-17: UK consumer data supplier; its policy says it compiles its database from partner competition, comparison and offer sites and may supply the data to clients. GB scope inferred because it builds its database from UK partner sites and refers to TPS and MPS.'
+      countries:
+        - GB
       sources:
         - https://mdeg.co.uk/privacy-policy/
       researched: "2026-12-17"
@@ -498,7 +500,9 @@ brokers:
       opt_out_url: https://omnisdata.co.uk/remove-my-details/
       region: eu
       category: marketing
-      notes: 'UK marketing database. Its data usage page names this address (Data Protection Officer) for information requests; the remove-my-details page offers a form and lists only info@omnisdata.co.uk. Verified 2026-12-17: UK consumer data supplier; its data usage page says it sources and collates information and supplies it to other companies.'
+      notes: 'UK marketing database. Its data usage page names this address (Data Protection Officer) for information requests; the remove-my-details page offers a form and lists only info@omnisdata.co.uk. Verified 2026-12-17: UK consumer data supplier; its data usage page says it sources and collates information and supplies it to other companies. GB scope inferred because it is a UK marketing database with no non-UK data described.'
+      countries:
+        - GB
       sources:
         - https://omnisdata.co.uk/data-usage/
         - https://omnisdata.co.uk/remove-my-details/
@@ -510,7 +514,7 @@ brokers:
       opt_out_url: https://www.twentyci.co.uk/opt-out/
       region: eu
       category: data-intermediary
-      notes: 'UK homemover and property-trigger data; for some clients it appends personal data (name, email) from third-party suppliers. Its policy also has a restriction-of-processing form. Rechecked 2026-12-17: the policy points to an opt-out form for source requests, access requests and stopping communications. Verified 2026-12-17: UK homemover and property data supplier that appends personal data from third-party data suppliers for client direct marketing.'
+      notes: 'UK homemover and property-trigger data; for some clients it appends personal data (name, email) from third-party suppliers. Its policy also has a restriction-of-processing form. Rechecked 2026-12-17: the policy points to an opt-out form for source requests, access requests and stopping communications. Verified 2026-12-17: UK homemover and property data supplier that appends personal data from third-party data suppliers for client direct marketing. GB scope inferred because it supplies UK homemover and property data, with no EU/EEA data described.'
       countries:
         - GB
       sources:
@@ -536,7 +540,9 @@ brokers:
       website: https://dmlconnect.com
       region: eu
       category: marketing
-      notes: 'UK data, tracing and direct-marketing company. Its privacy policy gives this address for rights requests and datacompliance@datamixx.co.uk for the DPO. Verified 2026-12-17: UK data supplier (DataMixx Ltd); its policy says it provides data to third parties for tracing, identity verification, credit risk and direct marketing.'
+      notes: 'UK data, tracing and direct-marketing company. Its privacy policy gives this address for rights requests and datacompliance@datamixx.co.uk for the DPO. Verified 2026-12-17: UK data supplier (DataMixx Ltd); its policy says it provides data to third parties for tracing, identity verification, credit risk and direct marketing. GB scope inferred because its policy says it does not transfer or store data outside the UK.'
+      countries:
+        - GB
       sources:
         - https://dmlconnect.com
         - https://dmlconnect.com/privacy-policy
@@ -547,7 +553,7 @@ brokers:
       website: https://dataondemand.co.uk
       region: eu
       category: data-intermediary
-      notes: 'UK tracing and verification data supplier to utilities and finance; it shares data with third parties. Requests go to this address with first name, surname and postcode. Verified 2026-12-17: UK data aggregator (Data OD Ltd); its policy says data is shared with other companies for marketing by post, email, phone and text.'
+      notes: 'UK tracing and verification data supplier to utilities and finance; it shares data with third parties. Requests go to this address with first name, surname and postcode. Verified 2026-12-17: UK data aggregator (Data OD Ltd); its policy says data is shared with other companies for marketing by post, email, phone and text. GB scope inferred because it is a UK-registered tracing and verification supplier to UK utilities and finance, with no non-UK data described.'
       countries:
         - GB
       sources:
@@ -561,7 +567,9 @@ brokers:
       opt_out_url: https://www.mydatachoices.co.uk/Suppress
       region: eu
       category: data-intermediary
-      notes: 'UK data and analytics supplier that shares data with marketing and ad-tech clients (it also licenses to UKPhonebook.com). Use the suppression form or the DPO email. Rechecked 2026-12-17: the privacy page now gives dpo@mydatachoices.co.uk for rights requests and the DPO, and no longer names dpo@sagacitysolutions.co.uk. Verified 2026-12-17: UK data supplier (Sagacity Solutions Ltd); its policy says it shares data with clients and sponsors so they can contact you.'
+      notes: 'UK data and analytics supplier that shares data with marketing and ad-tech clients (it also licenses to UKPhonebook.com). Use the suppression form or the DPO email. Rechecked 2026-12-17: the privacy page now gives dpo@mydatachoices.co.uk for rights requests and the DPO, and no longer names dpo@sagacitysolutions.co.uk. Verified 2026-12-17: UK data supplier (Sagacity Solutions Ltd); its policy says it shares data with clients and sponsors so they can contact you. GB scope inferred because it is a UK data supplier (Sagacity Solutions Ltd) with no non-UK data described.'
+      countries:
+        - GB
       sources:
         - https://www.mydatachoices.co.uk/privacy
         - https://www.mydatachoices.co.uk/Suppress
@@ -616,7 +624,9 @@ brokers:
       opt_out_url: https://ukbestoffers.co.uk/unsubscribe.php
       region: eu
       category: marketing
-      notes: 'UK lead-generation site that shares consumer details with selected third parties for marketing. The DPO email is obfuscated by JavaScript on the privacy page and was decoded from the page source. It asks for the subject line "Information Request". Verified 2026-12-17: UK lead-generation company whose policy says it shares data with selected third parties for marketing and profiling.'
+      notes: 'UK lead-generation site that shares consumer details with selected third parties for marketing. The DPO email is obfuscated by JavaScript on the privacy page and was decoded from the page source. It asks for the subject line "Information Request". Verified 2026-12-17: UK lead-generation company whose policy says it shares data with selected third parties for marketing and profiling. GB scope inferred because it is a UK lead-generation site storing data in the UK for UK marketing clients.'
+      countries:
+        - GB
       parent: Blue Volt Marketing Ltd
       sources:
         - https://ukbestoffers.co.uk/privacy.php
@@ -628,7 +638,7 @@ brokers:
       opt_out_url: https://www.caci.co.uk/data-privacy/privacy-policy/gdpr-suppression-form/
       region: eu
       category: marketing
-      notes: 'Holds UK consumer name-and-address data with actual, modelled and inferred attributes (Acorn segmentation, edited electoral register copy); compliance mailbox handles opt-out, erasure and objection, and the DPO is dpo@caci.co.uk; you stay on a suppression list after erasure. Rechecked 2026-12-17: /data-privacy/consumer-hub now redirects to a section of the privacy policy; the suppression form for removal from its products and client mailings is /data-privacy/privacy-policy/gdpr-suppression-form/. Verified 2026-12-17: UK consumer data and segmentation company; its policy says it provides names and addresses to clients to mail people who are not currently using their products or services.'
+      notes: 'Holds UK consumer name-and-address data with actual, modelled and inferred attributes (Acorn segmentation, edited electoral register copy); compliance mailbox handles opt-out, erasure and objection, and the DPO is dpo@caci.co.uk; you stay on a suppression list after erasure. Rechecked 2026-12-17: /data-privacy/consumer-hub now redirects to a section of the privacy policy; the suppression form for removal from its products and client mailings is /data-privacy/privacy-policy/gdpr-suppression-form/. Verified 2026-12-17: UK consumer data and segmentation company; its policy says it provides names and addresses to clients to mail people who are not currently using their products or services. GB scope inferred because it is a UK company holding UK consumer name-and-address data (Acorn, edited electoral register).'
       countries:
         - GB
       parent: CACI Limited
@@ -642,7 +652,9 @@ brokers:
       website: https://www.chooseleads.co.uk
       region: eu
       category: marketing
-      notes: 'UK B2C lead and data supplier for marketing calls. Its privacy policy PDF says to email the compliance mailbox with the phone number called; it then traces the data source and has it removed. Verified 2026-12-17: UK B2C data supplier whose policy says it supplies lists to clients for outbound direct marketing.'
+      notes: 'UK B2C lead and data supplier for marketing calls. Its privacy policy PDF says to email the compliance mailbox with the phone number called; it then traces the data source and has it removed. Verified 2026-12-17: UK B2C data supplier whose policy says it supplies lists to clients for outbound direct marketing. GB scope inferred because it is a UK B2C data supplier for UK marketing calls, with no non-UK data described.'
+      countries:
+        - GB
       parent: Choose Leads Limited
       sources:
         - https://www.chooseleads.co.uk/img/2025/03/privacy_policy.pdf
@@ -653,7 +665,9 @@ brokers:
       website: https://databubble.co.uk
       region: eu
       category: marketing
-      notes: 'UK B2B and B2C data broker. Its privacy policy gives this address for rights requests, including objecting to the supply of your data to other organisations for direct marketing. It may ask for proof of identity. Rechecked 2026-12-17: the rewritten policy no longer has the misspelled info@databuble.co.uk. Verified 2026-12-17: describes itself as an independent UK data broker supplying business and consumer marketing data.'
+      notes: 'UK B2B and B2C data broker. Its privacy policy gives this address for rights requests, including objecting to the supply of your data to other organisations for direct marketing. It may ask for proof of identity. Rechecked 2026-12-17: the rewritten policy no longer has the misspelled info@databuble.co.uk. Verified 2026-12-17: describes itself as an independent UK data broker supplying business and consumer marketing data. GB scope inferred because it describes itself as an independent UK data broker with UK-based service providers.'
+      countries:
+        - GB
       sources:
         - https://databubble.co.uk
         - https://databubble.co.uk/b2c-data/
@@ -678,7 +692,9 @@ brokers:
       website: https://www.surveys.co.uk
       region: eu
       category: marketing
-      notes: 'UK consumer survey and marketing data company (Worthi.org, Surveys.co.uk, Consumer Lifestyles, ThePrizeFinder). Its policy (last updated 17 December 2026) names this address for rights requests and the DPO. Verified 2026-12-17: UK survey and consumer data company whose policy says it shares details with selected companies to contact you by phone and post.'
+      notes: 'UK consumer survey and marketing data company (Worthi.org, Surveys.co.uk, Consumer Lifestyles, ThePrizeFinder). Its policy (last updated 17 December 2026) names this address for rights requests and the DPO. Verified 2026-12-17: UK survey and consumer data company whose policy says it shares details with selected companies to contact you by phone and post. GB scope inferred because its UK consumer survey sites share data for phone and post marketing, with no non-UK data described.'
+      countries:
+        - GB
       parent: DM Ltd
       sources:
         - https://www.surveys.co.uk/docs/PrivacyPolicy_Surveys.pdf
@@ -690,7 +706,9 @@ brokers:
       opt_out_url: https://dbsdata.co.uk/remove-my-details/
       region: eu
       category: marketing
-      notes: 'UK business and consumer data trader with a remove-from-file form and a compliance team mailbox. Verified 2026-12-17: UK data trader whose page says it buys and sells personal and business information to marketing organisations, agencies and brands.'
+      notes: 'UK business and consumer data trader with a remove-from-file form and a compliance team mailbox. Verified 2026-12-17: UK data trader whose page says it buys and sells personal and business information to marketing organisations, agencies and brands. GB scope inferred because it is a UK data trader selling UK business and consumer data, with no non-UK data described.'
+      countries:
+        - GB
       sources:
         - https://dbsdata.co.uk
         - https://dbsdata.co.uk/remove-my-details/
@@ -703,7 +721,9 @@ brokers:
       opt_out_url: https://www.lloydjames.com/unsubscribe
       region: eu
       category: marketing
-      notes: 'Trades as Lloyd James Data Consultancy. Marketing-services company whose data goes to named client brands; privacy policy updated 2025-12-08. Rechecked 2026-12-17: the site has an unsubscribe form that removes you from its database. Verified 2026-12-17: UK marketing data company (Resident database) whose policy says it may supply your information to clients for marketing.'
+      notes: 'Trades as Lloyd James Data Consultancy. Marketing-services company whose data goes to named client brands; privacy policy updated 2025-12-08. Rechecked 2026-12-17: the site has an unsubscribe form that removes you from its database. Verified 2026-12-17: UK marketing data company (Resident database) whose policy says it may supply your information to clients for marketing. GB scope inferred because it is a UK marketing company (Resident database) with no non-UK data described.'
+      countries:
+        - GB
       sources:
         - https://www.lloydjames.com/Dc/lloyd-james-media-privacy-policy.pdf
         - https://www.lloydjames.com/unsubscribe
@@ -714,7 +734,9 @@ brokers:
       website: https://www.activeyou.co.uk
       region: eu
       category: marketing
-      notes: 'Prize-draw sites whose policy (updated 2026-11-26) says it shares data with listed marketing services providers for marketing and profiling. Verified 2026-12-17: UK prize-draw and offer sites whose policy says it shares data for commercial gain with third parties.'
+      notes: 'Prize-draw sites whose policy (updated 2026-11-26) says it shares data with listed marketing services providers for marketing and profiling. Verified 2026-12-17: UK prize-draw and offer sites whose policy says it shares data for commercial gain with third parties. GB scope inferred because its UK prize-draw and offer sites share data with marketers, with no non-UK data described.'
+      countries:
+        - GB
       sources:
         - https://www.activeyou.co.uk/documents/privacy
       researched: "2026-12-17"
@@ -736,7 +758,9 @@ brokers:
       website: https://pmdsc.co.uk
       region: eu
       category: data-intermediary
-      notes: 'UK lead and data broker that supplies consumer data from sources to buyers. Its privacy policy PDF also lists enquiries@pmdsc.co.uk and says it keeps a suppression file. Rechecked 2026-12-17: the homepage now links privacy policy version 2026.d (updated 25/02/2026); the older /PMDSCPrivacyPolicy.pdf is version 2024.c with a superseded registered office. Verified 2026-12-17: UK consumer data broker whose policy says it brokers the supply of personal data from sources to buyers for marketing.'
+      notes: 'UK lead and data broker that supplies consumer data from sources to buyers. Its privacy policy PDF also lists enquiries@pmdsc.co.uk and says it keeps a suppression file. Rechecked 2026-12-17: the homepage now links privacy policy version 2026.d (updated 25/02/2026); the older /PMDSCPrivacyPolicy.pdf is version 2024.c with a superseded registered office. Verified 2026-12-17: UK consumer data broker whose policy says it brokers the supply of personal data from sources to buyers for marketing. GB scope inferred because it is a UK lead and data broker with no non-UK data described.'
+      countries:
+        - GB
       sources:
         - https://pmdsc.co.uk/wp-content/uploads/2026/12/PMDSCPrivacyPolicy.2026.d_v2.pdf
       researched: "2026-12-17"
@@ -746,7 +770,7 @@ brokers:
       website: https://www.auramediagroup.co.uk
       region: eu
       category: marketing
-      notes: 'UK data marketing agency that receives consumer data from sources and supplies it to clients. Its policy gives this mailbox for access, correction and "who was my data shared with" requests. The YourOffers brand is not named on the policy page. Rechecked 2026-12-17: the policy (updated 27 October 2026) now names YourOffers.co.uk and its other brands. Verified 2026-12-17: UK data marketing agency whose policy says it receives consumer data and supplies it to clients for direct marketing.'
+      notes: 'UK data marketing agency that receives consumer data from sources and supplies it to clients. Its policy gives this mailbox for access, correction and "who was my data shared with" requests. The YourOffers brand is not named on the policy page. Rechecked 2026-12-17: the policy (updated 27 October 2026) now names YourOffers.co.uk and its other brands. Verified 2026-12-17: UK data marketing agency whose policy says it receives consumer data and supplies it to clients for direct marketing. GB scope inferred because its policy and domain are UK, and it supplies UK consumer data to clients.'
       countries:
         - GB
       parent: Aura Media Group Limited
