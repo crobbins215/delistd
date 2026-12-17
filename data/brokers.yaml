@@ -12181,7 +12181,7 @@ brokers:
       website: https://www.driven-ms.co.uk
       region: eu
       category: marketing
-      notes: UK B2B data supplier whose Business118 privacy policy says it maintains "our business database of UK business location information" and provides it to clients. The policy names this as the controller's address; its rights section also prints customer.service@driven-ms.co.uk (2026-12-17).
+      notes: 'UK B2B data supplier whose Business118 privacy policy (PDF) says it maintains "our business database of UK business location information" and provides it to clients. The policy gives its email address as customer.services@driven-ms.co.uk (used here), but its direct marketing and employee sections print customer.service@driven-ms.co.uk (no "s"), so a bounce on one spelling means try the other. It names its data protection officer as Robert Watson at Rob@driven-ms.co.uk, or by post to 50 High Street, Mold, Flintshire, CH7 1BH (2026-12-17).'
       countries:
         - GB
       parent: Driven Marketing Services Ltd
