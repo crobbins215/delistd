@@ -1170,7 +1170,7 @@ brokers:
       opt_out_url: https://cognism.privacy.saymine.io/cognism
       region: global
       category: marketing
-      notes: 'Rechecked 2026-12-17: the policy names privacy@cognism.com and the Privacy Centre for requests. Region global: the controller is Cognism Limited (UK, supervised by the ICO), its policy gives rights to people "based in the EU/ EEA/UK", and it has a separate US state notice.'
+      notes: 'Rechecked 2026-12-17: the policy names privacy@cognism.com and the Privacy Centre for requests. Region global: its policy gives rights to people "based in the EU/ EEA/UK" and has a separate US state notice. Not verified from the policy text: that Cognism Limited is the controller and ICO-supervised (taken from the earlier entry).'
       parent: Cognism Limited
       hq: London, United Kingdom (registered office)
       sources:
@@ -2735,9 +2735,9 @@ brokers:
       email: support@lead411.io
       website: https://www.lead411.com/
       opt_out_url: https://www.lead411.com/your-privacy-choices/
-      region: us
+      region: global
       category: marketing
-      notes: 'Rechecked 2026-12-17: the privacy policy and privacy choices page give support@lead411.io for requests; lead411_privacy@l4mail.com appears on neither.'
+      notes: 'Rechecked 2026-12-17: the privacy policy and privacy choices page give support@lead411.io for requests; lead411_privacy@l4mail.com appears on neither. Region global: section 7, "Notice to European Residents", says it "applies only to individuals in the European Economic Area" (and covers the UK), names Lead411 Corporation as controller and routes requests to /your-privacy-choices or support@lead411.io. Its contact data table lists a "Consumers" category.'
       sources:
         - https://www.lead411.com/privacy-policy/
         - https://www.lead411.com/your-privacy-choices/
@@ -3607,7 +3607,7 @@ brokers:
       opt_out_url: https://privacy.peopledatalabs.com/policies?name=privacy-center#people-data-labs-privacy-center
       region: global
       category: marketing
-      notes: 'Reply confirms this inbox is monitored and points to the existing opt_out_url as the self-service option (2026-08-21). Region global (2026-12-17): section 13 of its policy, "EU/UK Privacy Contacts, Representatives, and Indirect Collection Notice", addresses people in the EEA and the UK.'
+      notes: Reply confirms this inbox is monitored and points to the existing opt_out_url as the self-service option (2026-08-21). Region global (2026-12-17), from the PR author's reading of section 13 of its policy ("EU/UK Privacy Contacts, Representatives, and Indirect Collection Notice"); not independently verified, the policy page is a JavaScript app that could not be fetched.
       sources:
         - https://privacy.peopledatalabs.com/policies?name=privacy-policy
       researched: "2026-12-17"
@@ -4378,7 +4378,7 @@ brokers:
       opt_out_url: https://snov.io/do-not-sell-my-personal-information
       region: global
       category: marketing
-      notes: 'Region global (2026-12-17): its policy appoints an EU representative under Article 27 GDPR and records a legitimate interest assessment for processing third-party data.'
+      notes: 'Region global (2026-12-17): its policy appoints an EU representative under Article 27 GDPR and records a legitimate interest assessment for processing third-party data. Its policy also names an external DPO (Privacity GmbH) at snovio_dpo@snov.io and the EU/EEA representative representative@privacity.de.'
       sources:
         - https://snov.io/privacy-policy
       researched: "2026-12-17"
@@ -7008,7 +7008,7 @@ brokers:
       opt_out_url: https://www.zoominfo.com/trust-center/your-privacy
       region: global
       category: marketing
-      notes: 'From the California and Oregon data-broker registries (2026); contact details as the broker filed them. Region global (2026-12-17): ZoomInfo Ireland Limited''s EEA/UK/CH privacy policy covers individuals in its directory and names the ICO for people in the UK. Neither current policy shows privacy@zoominfo.com; both route requests to a privacy web form.'
+      notes: 'From the California and Oregon data-broker registries (2026); contact details as the broker filed them. Region global (2026-12-17): ZoomInfo Ireland Limited''s EEA/UK/CH privacy policy covers individuals in its directory and names the ICO for people in the UK. Verified: the main policy lists no email address and routes requests (and DPO contact) to a privacy web form at zoominfo.com/trust-center/privacy-request, so privacy@zoominfo.com is unconfirmed and the opt_out_url is the safer route. Not rechecked: the global (EEA/UK/CH) policy page.'
       sources:
         - https://www.zoominfo.com/legal/privacy-policy
         - https://www.zoominfo.com/legal/privacy-policy-global
