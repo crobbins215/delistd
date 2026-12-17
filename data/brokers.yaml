@@ -12047,7 +12047,9 @@ brokers:
       opt_out_url: https://m.locategb.com/LocateGB_search_engine_removal_request-1.pdf
       region: eu
       category: people-search
-      notes: 'UK people-search sites built from the open electoral register, births, deaths, marriages and company directors. Its privacy page says "We will not accept an email request for removal of entries": use the removal request form (PDF) instead (2026-12-17).'
+      notes: 'UK people-search sites built from the open electoral register, births, deaths, marriages and company directors. Its privacy page says "We will not accept an email request for removal of entries". Removal from its public search results is by the removal request form (PDF). Removal from its private subscription databases must be a written request under section 10 of the Data Protection Act, signed, giving the reasons removal is required, and it may verify identities (2026-12-17). Country scope: UK registers.'
+      countries:
+        - GB
       parent: 1st Locate (UK) Limited
       sources:
         - https://www.tracegenie.com/privacy.html
