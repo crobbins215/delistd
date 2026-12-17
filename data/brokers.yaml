@@ -12149,6 +12149,153 @@ brokers:
         - https://www.peopletraceuk.com/Privacy_Policy.asp
         - https://www.peopletraceuk.com/RequestRecordRemoval.asp
       researched: "2026-12-03"
+    - id: kallidata
+      name: KalliData
+      email: privacy@kallidata.co.uk
+      website: https://kallidata.co.uk
+      region: eu
+      category: marketing
+      notes: 'Database of UK aesthetics and beauty businesses, many run by sole traders, licensed to suppliers to the sector; trading name of a sole trader in England. Its privacy page says "For anything about your data, including opting out, email privacy@kallidata.co.uk" (2026-12-17). Country scope from the same page: "KalliData maintains a database of UK businesses".'
+      countries:
+        - GB
+      sources:
+        - https://kallidata.co.uk/legal/privacy/
+      researched: "2026-12-17"
+    - id: 118-data-resource
+      name: 118 Data Resource Ltd (118 Group)
+      email: compliance@118group.co.uk
+      website: https://118group.co.uk
+      region: eu
+      category: marketing
+      notes: Licenses UK business data, "all the actively trading businesses in the UK" with about 1.4 million named contacts. Its own privacy pages did not load; this address is the data protection officer on its ICO register entry Z1704185 (2026-12-17), which also lists the trading name 118 Information.
+      countries:
+        - GB
+      parent: 118 Data Resource Limited
+      sources:
+        - https://118group.co.uk/business-data/
+        - https://ico.org.uk/ESDWebPages/Entry/Z1704185
+      researched: "2026-12-17"
+    - id: driven-marketing-services
+      name: Driven Marketing Services Ltd (Business118)
+      email: customer.services@driven-ms.co.uk
+      website: https://www.driven-ms.co.uk
+      region: eu
+      category: marketing
+      notes: UK B2B data supplier whose Business118 privacy policy says it maintains "our business database of UK business location information" and provides it to clients. The policy names this as the controller's address; its rights section also prints customer.service@driven-ms.co.uk (2026-12-17).
+      countries:
+        - GB
+      parent: Driven Marketing Services Ltd
+      sources:
+        - https://www.driven-ms.co.uk/wp-content/uploads/2022/10/business-118-privacy-policy.pdf
+      researched: "2026-12-17"
+    - id: electric-marketing
+      name: Electric Marketing Ltd
+      email: compliance@electricmarketing.co.uk
+      website: https://www.electricmarketing.co.uk
+      region: eu
+      category: marketing
+      notes: 'B2B data compiler whose privacy notice describes "compiling a database of business contacts to be used by Electric Marketing''s clients" and names this address for its data protection officer (2026-12-17). Country scope from the same notice: it processes data on "decision makers and budget holders in medium-to-large organisations in the UK".'
+      countries:
+        - GB
+      parent: Electric Marketing Limited
+      sources:
+        - https://www.electricmarketing.co.uk/privacy
+      researched: "2026-12-17"
+    - id: beauhurst
+      name: Beauhurst
+      email: dataprotection@beauhurst.com
+      website: https://www.beauhurst.com
+      region: eu
+      category: marketing
+      notes: Company intelligence platform that profiles directors, shareholders, founders and senior employees from public and third-party sources. Its policy names this address for its DPO (2026-12-17) and says the data "covers people associated with companies we track in the United Kingdom and, currently, Germany and Ireland".
+      countries:
+        - GB
+        - DE
+        - IE
+      parent: Business Funding Research Ltd
+      sources:
+        - https://www.beauhurst.com/privacy-policy/
+      researched: "2026-12-17"
+    - id: global-database
+      name: Global Database
+      email: privacy@globaldatabase.com
+      website: https://www.globaldatabase.com
+      region: global
+      category: marketing
+      notes: UK-registered B2B database built from "400+ official registries in 200+ countries" and websites; its database notice covers names, emails, positions and phone numbers of business contacts, and names this address for rights requests (2026-12-17).
+      parent: Global Data Intelligence Limited
+      sources:
+        - https://www.globaldatabase.com/privacy-policy
+      researched: "2026-12-17"
+    - id: prospect360
+      name: Prospect360
+      email: data@prospect360.co.uk
+      website: https://www.prospect360.co.uk
+      region: eu
+      category: marketing
+      notes: Describes itself as UK data brokers supplying B2B, consumer and public sector lists; its privacy policy says to email this address to stop processing (read 2026-12-17; the site refuses scripted fetches).
+      parent: Intertec Data Solutions Limited
+      sources:
+        - https://www.prospect360.co.uk/privacy-policy/
+      researched: "2026-12-17"
+    - id: factary
+      name: Factary
+      email: DataProtectionOfficer@factary.com
+      website: https://factary.com
+      region: eu
+      category: marketing
+      notes: Prospect research on wealthy individuals and philanthropists for charities; it keeps an internal database of UK demographic data and mostly acts as a processor for client charities, so it may pass erasure requests to them. Its policy gives this address for opting out and subject access (2026-12-17).
+      parent: The Factary Limited
+      sources:
+        - https://factary.com/about-us/privacy-policy/
+      researched: "2026-12-17"
+    - id: prospecting-for-gold
+      name: Prospecting for Gold
+      email: datacontroller@prospectingforgold.co.uk
+      website: https://prospectingforgold.co.uk
+      region: eu
+      category: marketing
+      notes: 'Wealth-screening database of high net worth individuals for fundraisers; its privacy statement names this address for questions and deletion requests (2026-12-17). Country scope from its database page: about 270,000 high net worth and well-connected individuals "based in the UK".'
+      countries:
+        - GB
+      parent: Prospecting for Gold Limited
+      sources:
+        - https://prospectingforgold.co.uk/privacy-policy/
+      researched: "2026-12-17"
+    - id: marketscan
+      name: Marketscan
+      email: dataprotection@marketscan.co.uk
+      website: https://www.marketscan.co.uk
+      region: eu
+      category: marketing
+      notes: B2B data supplier (Megabase, over 3 million UK businesses) whose policy says it licenses company and business contact information for marketing, and names this address for access, erasure and objection (2026-12-17).
+      parent: Marketscan Data Solutions Ltd
+      sources:
+        - https://www.marketscan.co.uk/privacy-policy/
+      researched: "2026-12-17"
+    - id: 1st-locate-uk
+      name: 1st Locate (Tracegenie, LocateGB)
+      email: ""
+      website: https://www.tracegenie.com
+      opt_out_url: https://m.locategb.com/LocateGB_search_engine_removal_request-1.pdf
+      region: eu
+      category: people-search
+      notes: 'UK people-search sites built from the open electoral register, births, deaths, marriages and company directors. Its privacy page says "We will not accept an email request for removal of entries": use the removal request form (PDF) instead (2026-12-17).'
+      parent: 1st Locate (UK) Limited
+      sources:
+        - https://www.tracegenie.com/privacy.html
+      researched: "2026-12-17"
+    - id: crediva
+      name: Crediva
+      email: enquiry@crediva.co.uk
+      website: https://crediva.co.uk
+      region: eu
+      category: financial-b2b
+      notes: FCA-authorised UK credit reference agency in the LexisNexis Risk Solutions group, built from the electoral register and other UK sources. Its processing notice says "You can email us at enquiry@crediva.co.uk to submit your request" (2026-12-17). Credit reference data is usually retained under a legal basis, so expect erasure to be refused for that data.
+      parent: Crediva Limited
+      sources:
+        - https://crediva.co.uk/processing-notice/
+      researched: "2026-12-17"
     - id: pmdsc
       name: PMDSC Ltd
       email: compliance@pmdsc.co.uk
